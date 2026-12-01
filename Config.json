@@ -8,9 +8,9 @@
     "storageBucket": "notif-3b442.firebasestorage.app"
   },
   "update": {
-    "version": "4.0.5",
+    "version": "5.0.0",
     "build": 5,
-    "apk_url": "https://github.com/skylinneganteng18/18Skylinne/releases/tag/4.0.5",
+    "apk_url": "https://github.com/skylinneganteng18/18Skylinne/releases/edit/5.0.0",
     "changelog": "Beberapa penambahan fitur dan perbaikan fitur",
     "mandatory": true
   },
