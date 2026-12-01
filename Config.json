@@ -10,7 +10,7 @@
   "update": {
     "version": "5.0.0",
     "build": 7,
-    "apk_url": "https://github.com/skylinneganteng18/18Skylinne/releases/edit/5.0.0",
+    "apk_url": "https://github.com/skylinneganteng18/18Skylinne/releases/tag/5.0.0",
     "changelog": "Beberapa penambahan fitur dan perbaikan fitur",
     "mandatory": true
   },
