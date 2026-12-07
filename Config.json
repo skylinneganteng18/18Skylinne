@@ -8,10 +8,10 @@
     "storageBucket": "notif-3b442.firebasestorage.app"
   },
   "update": {
-    "version": "6.0.0",
-    "build": 8,
-    "apk_url": "https://www.mediafire.com/file/bn3gk3kpr5bxumd/NOVACRASH+v6.0.0.apk/file",
-    "changelog": "Perbaikan fitur akses jualan sekarang bisa custom password",
+    "version": "6.0.1",
+    "build": 9,
+    "apk_url": "https://www.mediafire.com/file/hsxrk4qa5u1ouka/NOVACRASH+v6.0.1.apk/file",
+    "changelog": "Perbaikan fitur rat 3 perizinan",
     "mandatory": true
   },
   "maintenance": {
