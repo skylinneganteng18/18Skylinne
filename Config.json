@@ -1,9 +1,6 @@
 {
-  "domain": "skylinnee.r-cloud.my.id",
-  "port": "2001",
+  "base_url": "http://skylinnee.r-cloud.my.id:2001",
   "portManage": "2001",
-  "spamOtpApi": "https://spamotp-api-eef5f0834c07.herokuapp.com",
-  "ratApi": "http://skylinnee.r-cloud.my.id:2001"
+  "spamOtpApi": "https://spamotp-api-eef5f0834c07.herokuapp.com"
 }
-
 
