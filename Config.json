@@ -1,6 +1,18 @@
 {
   "base_url": "http://skylinnee.r-cloud.my.id:2001",
   "portManage": "2001",
-  "spamOtpApi": "https://spamotp-api-eef5f0834c07.herokuapp.com"
-}
 
+  "update": {
+    "version": "7.0.1",
+    "build": 10,
+    "apk_url": "https://link-download-apk-baru.apk",
+    "changelog": "Perbaikan bug, optimasi performa, dan update keamanan."
+  },
+
+  "maintenance": {
+    "is_maintenance": false,
+    "title": "Sedang Perbaikan",
+    "message": "Server sedang dalam perbaikan. Silakan coba beberapa saat lagi.",
+    "estimated_time": "10 menit"
+  }
+}
