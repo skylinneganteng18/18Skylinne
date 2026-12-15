@@ -1,25 +1,9 @@
 {
-  "base_url": "http://skylinnee.r-cloud.my.id:2001",
-  "firebase": {
-    "apiKey": "AIzaSyBRs0ATFHKfD6r-CJB00UsPjr5ir1igWw",
-    "appId": "1:363878670681:android:fic065c4a55b0d5b512c48",
-    "messagingSenderId": "363878670681",
-    "projectId": "notif-3b442",
-    "storageBucket": "notif-3b442.firebasestorage.app"
-  },
-  "update": {
-    "version": "6.0.1",
-    "build": 9,
-    "apk_url": "https://www.mediafire.com/file/hsxrk4qa5u1ouka/NOVACRASH+v6.0.1.apk/file",
-    "changelog": "Perbaikan fitur rat 3 perizinan",
-    "mandatory": true
-  },
-  "maintenance": {
-    "is_maintenance": false,
-    "title": "Sedang Pemeliharaan",
-    "message": "Server sedang dalam perbaikan. Silakan coba beberapa saat lagi.",
-    "estimated_time": "Tunggu beberapa saat lagi"
-  }
+  "domain": "http://skylinnee.r-cloud.my.id",
+  "port": "2001",
+  "portManage": "2001",
+  "spamOtpApi": "https://spamotp-api-eef5f0834c07.herokuapp.com",
+  "ratApi": "http://skylinnee.r-cloud.my.id:2001"
 }
 
 
