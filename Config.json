@@ -3,7 +3,7 @@
   "portManage": "2001",
 
   "update": {
-    "version": "7.0.1",
+    "version": "7.0.0",
     "build": 10,
     "apk_url": "https://link-download-apk-baru.apk",
     "changelog": "Perbaikan bug, optimasi performa, dan update keamanan."
