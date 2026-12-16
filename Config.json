@@ -3,14 +3,14 @@
   "portManage": "2001",
 
   "update": {
-    "version": "7.0.0",
-    "build": 10,
+    "version": "6.0.0",
+    "build": 9,
     "apk_url": "https://link-download-apk-baru.apk",
     "changelog": "Perbaikan bug, optimasi performa, dan update keamanan."
   },
 
   "maintenance": {
-    "is_maintenance": false,
+    "is_maintenance": true,
     "title": "Sedang Perbaikan",
     "message": "Server sedang dalam perbaikan. Silakan coba beberapa saat lagi.",
     "estimated_time": "10 menit"
