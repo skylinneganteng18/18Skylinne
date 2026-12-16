@@ -1,6 +1,6 @@
 {
-  "base_url": "http://skylinnee.r-cloud.my.id:2001",
-  "portManage": "2001",
+  "base_url": "http://gelo.r-cloud.my.id:25565",
+  "portManage": "25565",
 
   "update": {
     "version": "7.0.0",
