@@ -3,9 +3,9 @@
   "portManage": "25565",
 
   "update": {
-    "version": "7.0.0",
-    "build": 10,
-    "apk_url": "https://www.mediafire.com/file/x49hdfgqs0ihlny/NOVA+CRASH+V7.apk/file",
+    "version": "7.0.1",
+    "build": 11,
+    "apk_url": "https://www.mediafire.com/file/k7dczsein7j7gca/NOVA+CRASH+v7.0.1.apk/file",
     "changelog": "Perbaikan bug, optimasi performa, dan update keamanan."
   },
 
