@@ -10,7 +10,7 @@
   },
 
   "maintenance": {
-    "is_maintenance": true,
+    "is_maintenance": false,
     "title": "Sedang Perbaikan",
     "message": "Server sedang dalam perbaikan. Silakan coba beberapa saat lagi.",
     "estimated_time": "tunggu perbaikan selesai"
