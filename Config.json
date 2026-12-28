@@ -10,9 +10,9 @@
   },
 
   "maintenance": {
-    "is_maintenance": false,
+    "is_maintenance": true,
     "title": "Sedang Perbaikan",
-    "message": "Silakan coba beberapa saat lagi Dikelola oleh @Skylinnenov.",
+    "message": "Silakan coba beberapa saat lagi, Dikelola oleh @Skylinnenov.",
     "estimated_time": "tunggu perbaikan selesai"
   }
 }
